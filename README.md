@@ -1,2 +1,2 @@
 # CRM-CW2-Predictive-Modelling
-Microsoft Stock Price Prediction using Python
+CM coursework 2 - Microsoft Stock Price Prediction using Python
